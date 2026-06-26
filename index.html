@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>✨ Task Manager</h1>
+
+        <p>Organize your work beautifully.</p>
+
+    </header>
+
+
+    <section class="dashboard">
+
+        <div class="card total-card">
+
+            <h2 id="totalTasks">0</h2>
+
+            <span>Total Tasks</span>
+
+        </div>
+
+        <div class="card pending-card">
+
+            <h2 id="pendingTasks">0</h2>
+
+            <span>Pending</span>
+
+        </div>
+
+        <div class="card completed-card">
+
+            <h2 id="completedTasks">0</h2>
+
+            <span>Completed</span>
+
+        </div>
+
+    </section>
+
+
+    <section class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search your tasks..."
+            onkeyup="searchTask()">
+
+    </section>
+
+
+    <section class="task-form">
+
+        <h2>Add New Task</h2>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Task Name">
+
+        <textarea
+            id="taskDescription"
+            placeholder="Task Description"></textarea>
+
+        <div class="row">
+
+            <input
+                type="date"
+                id="taskDate">
+
+            <select id="priority">
+
+                <option value="High">⭐ High</option>
+
+                <option value="Medium">🌼 Medium</option>
+
+                <option value="Low">🌿 Low</option>
+
+            </select>
+
+        </div>
+
+        <button onclick="addTask()">
+
+            ➕ Add Task
+
+        </button>
+
+    </section>
+
+
+    <section id="taskList">
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
